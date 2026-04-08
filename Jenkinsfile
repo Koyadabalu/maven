@@ -21,7 +21,7 @@ pipeline
         {
             steps
             {
-                deploy adapters: [tomcat9(alternativeDeploymentContext: '', credentialsId: '221367e5-21dd-42b1-82ca-e21799ef976b', path: '', url: 'http://65.2.140.24:8080')], contextPath: 'test1', war: '**/*.war'
+                deploy adapters: [tomcat9(alternativeDeploymentContext: '', credentialsId: '221367e5-21dd-42b1-82ca-e21799ef976b', path: '', url: 'http://13.206.71.68:8080')], contextPath: 'test1', war: '**/*.war'
             }
         }
         stage('ContTesting')
@@ -36,7 +36,7 @@ pipeline
         {
             steps
             {
-                deploy adapters: [tomcat9(alternativeDeploymentContext: '', credentialsId: '221367e5-21dd-42b1-82ca-e21799ef976b', path: '', url: 'http://13.232.10.42:8080')], contextPath: 'prod1', war: '**/*.war'
+                deploy adapters: [tomcat9(alternativeDeploymentContext: '', credentialsId: '221367e5-21dd-42b1-82ca-e21799ef976b', path: '', url: 'http://43.205.124.132:8080')], contextPath: 'prod1', war: '**/*.war'
             }
         }
     }
